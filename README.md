@@ -8,7 +8,7 @@
 ## Daftar Program
 
 | File | Deskripsi |
-|---|---|---|
+|---|---|
 | Soal1.java | Program kasir Warung Kopi Bu Sari |
 | Soal2.java | Program perhitungan nilai kuis Andi |
 | Soal3.java | Program perhitungan biaya parkir kampus |
