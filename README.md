@@ -7,7 +7,7 @@
 
 ## Daftar Program
 
-| File | Deskripsi | Materi |
+| File | Deskripsi |
 |---|---|---|
 | Soal1.java | Program kasir Warung Kopi Bu Sari |
 | Soal2.java | Program perhitungan nilai kuis Andi |
